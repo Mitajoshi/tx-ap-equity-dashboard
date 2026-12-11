@@ -1,0 +1,7 @@
+@"
+.isdapenv/
+__pycache__/
+*.pyc
+*.txt
+.vscode/
+"@ | Out-File -FilePath .gitignore -Encoding utf8
